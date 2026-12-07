@@ -59,7 +59,7 @@ auto-launch = "0.6"
 # unavailable. Step 6 originally used this for a manual GetMessage loop;
 # step 9 hands the loop to eframe/winit but keeps the system-parameters
 # call for popup positioning.
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_UI_WindowsAndMessaging",
     "Win32_Foundation",
     "Win32_Graphics_Gdi",
